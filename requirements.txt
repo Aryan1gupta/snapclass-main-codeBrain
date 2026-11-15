@@ -1,0 +1,19 @@
+#utilities
+numpy
+pandas
+scikit-learn
+
+#Face recognition
+dlib-bin
+
+#yaha pr directly github se install kr rahe hai
+git+https://github.com/ageitgey/face_recognition_models
+setuptools<70.0.0
+
+supabase #For storing data
+bcrypt #It is for hashing(like :- pass=abc so it store like:-fhrjenj%4435$%##@#)
+
+segno #for creating urls
+pillow #IMAGE PREPROCESSING
+
+streamlit
