@@ -1,3 +1,5 @@
+streamlit
+
 #utilities
 numpy
 pandas
@@ -13,7 +15,10 @@ setuptools<70.0.0
 supabase #For storing data
 bcrypt #It is for hashing(like :- pass=abc so it store like:-fhrjenj%4435$%##@#)
 
-segno #for creating urls
+segno #for creating urls & Qr codes(A Python library for generating QR codes.)
 pillow #IMAGE PREPROCESSING
 
-streamlit
+
+
+librosa
+resemblyzer
